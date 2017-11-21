@@ -1,7 +1,7 @@
 ```qmd
 -tw:"""
 ```
-This was snuck into a survey, but it looks like #EMNLP2018 will be in Brussels, 10/31–11/4. See you all there?
+>This was snuck into a survey, but it looks like #EMNLP2018 will be in Brussels, 10/31–11/4. See you all there?
 ```
 -""":
 -:[@]::sleepinyourhat
@@ -9,7 +9,7 @@ This was snuck into a survey, but it looks like #EMNLP2018 will be in Brussels, 
 
 -tw:"""
 ```
-First workshop on Fact Extraction and VERification (#FEVER) to be held at #emnlp2018 - @vlachos_nlp @c_christodoulop @deliprao @SheffieldNLP @amazon We are looking forward to the discussions and your submissions about #factchecking
+>First workshop on Fact Extraction and VERification (#FEVER) to be held at #emnlp2018 - @vlachos_nlp @c_christodoulop @deliprao @SheffieldNLP @amazon We are looking forward to the discussions and your submissions about #factchecking
 ```
 -""":
 -:[@]::j6mes

@@ -1,1 +1,2 @@
-https://twitter.com/gchrupala/status/932973997280628737
+- https://twitter.com/gchrupala/status/932973997280628737
+- https://twitter.com/lucie_nlp/status/933081144278638592?s=17

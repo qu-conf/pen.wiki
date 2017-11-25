@@ -1,0 +1,2 @@
+- https://github.com/iataken/explib/tree/master/dataset/DBLP
+- https://github.com/yuzhimanhua/Mining-DBLP

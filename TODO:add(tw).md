@@ -4,4 +4,5 @@
 - https://twitter.com/migballesteros/status/932982664235241474
 - https://twitter.com/rsalakhu/status/933109889244762113
 - https://twitter.com/ants_conf/status/917511082259906560
-- https://twitter.com/carrasqu/status/934597415172177920?s=17
+- https://twitter.com/carrasqu/status/934597415172177920
+- https://twitter.com/bguedj/status/933710802535813121?s=17

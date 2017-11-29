@@ -13,3 +13,4 @@
 - https://twitter.com/KyleCranmer/status/935516022668431361
 - https://twitter.com/mark_riedl/status/935562419996327937
 - https://twitter.com/anshulkundaje/status/935649945620594690
+- https://twitter.com/DhruvBatraDB/status/935678469761101825

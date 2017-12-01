@@ -1,1 +1,2 @@
-https://www.aclweb.org/mirror/emnlp2016/accepted-papers.html
+- https://www.aclweb.org/mirror/emnlp2016/accepted-papers.html
+- https://research.fb.com/facebook-research-at-nips-2017/

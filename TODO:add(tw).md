@@ -19,3 +19,4 @@
 - https://twitter.com/samim/status/936583587658420225
 - https://twitter.com/IBMResearch/status/936715433998249989
 - https://twitter.com/alxndrkalinin/status/937029219535806465
+- https://twitter.com/pabbeel/status/917784620921266176

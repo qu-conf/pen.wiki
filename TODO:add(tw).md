@@ -22,3 +22,4 @@
 - https://twitter.com/pabbeel/status/917784620921266176
 - https://twitter.com/Smerity/status/937159563735851008
 - https://twitter.com/googleresearch/status/937414419453067264
+' https://twitter.com/xbresson/status/937954141401260032

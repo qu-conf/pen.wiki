@@ -2,3 +2,4 @@
 - https://research.fb.com/facebook-research-at-nips-2017/
 - http://computervision.wikia.com/wiki/Main_Page (see Conferences subsection)
 - http://csml.stats.ox.ac.uk/news/2017-12-02-nips-workshops/
+- https://twitter.com/arankhanna/status/939590898802868225

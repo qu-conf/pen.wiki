@@ -24,3 +24,4 @@
 - https://twitter.com/googleresearch/status/937414419453067264
 - https://twitter.com/xbresson/status/937954141401260032
 - https://twitter.com/_rockt/status/939165175382401024
+- https://twitter.com/yoavgo/status/939639093843161088

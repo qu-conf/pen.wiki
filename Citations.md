@@ -1,0 +1,5 @@
+- https://github.com/frederick0329/citations
+  - citations counts for NIPS, ICML, ACL, EMNLP, CVPR, ECCV, and ICCV
+  - could this be changed to pull down a full list of citations?
+    - surely OpenCitations would be the better way to obtain this information...?
+      - already downloaded this dataset

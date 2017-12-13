@@ -1,0 +1,2 @@
+- all slides: https://medium.com/@ACMRecSys/presentation-slides-of-recsys2017-c16ca4870770
+  - via: https://twitter.com/ACMRecSys/status/931444465658679296

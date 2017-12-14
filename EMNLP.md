@@ -1,0 +1,1 @@
+- info on past conferences: http://www.cs.jhu.edu/~yarowsky/sigdat.html

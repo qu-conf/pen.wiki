@@ -8,3 +8,4 @@
 - HGM https://mobile.twitter.com/carninci/status/946223061698613248
 - LSA
 - symposium? https://psoc.c2b2.columbia.edu/index.php/cancer-genomics-and-mathematical-data-analysis-symposium/
+- https://twitter.com/nathanbroon/status/940953092631203841

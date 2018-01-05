@@ -1,0 +1,2 @@
+- https://docs.google.com/spreadsheets/d/1N5FNcJpNC_Lm3_nJOfO5RgzWQbD3n4NJsZX-0BpxruY/edit#gid=0
+- https://www.youtube.com/watch?v=h6KWCCXUPl0

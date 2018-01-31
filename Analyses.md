@@ -1,2 +1,3 @@
 - https://unsupervisedmethods.com/nips-accepted-papers-stats-26f124843aa0
 - http://www.marekrei.com/blog/ml-nlp-publications-in-2017/
+- http://webia.lip6.fr/~pajot/dataviz.html

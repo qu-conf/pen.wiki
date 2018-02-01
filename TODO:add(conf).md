@@ -12,3 +12,4 @@
 - HiTSeq
 - #DMI18
 - DLD
+- https://www.datasciencecentral.com/profiles/blogs/data-science-machine-learning-and-ai-conferences-and-events-2018

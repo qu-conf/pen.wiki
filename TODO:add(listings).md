@@ -4,3 +4,4 @@
 - http://csml.stats.ox.ac.uk/news/2017-12-02-nips-workshops/
 - https://twitter.com/arankhanna/status/939590898802868225
 - https://www.turing.ac.uk/media/news/turing-nips-2017/
+- https://twitter.com/fpedregosa/status/1014749166998781952

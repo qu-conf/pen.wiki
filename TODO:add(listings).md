@@ -5,3 +5,4 @@
 - https://twitter.com/arankhanna/status/939590898802868225
 - https://www.turing.ac.uk/media/news/turing-nips-2017/
 - https://twitter.com/fpedregosa/status/1014749166998781952
+- https://twitter.com/ml_review/status/1015708894449012736

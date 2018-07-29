@@ -14,3 +14,7 @@
 - DLD
 - https://www.datasciencecentral.com/profiles/blogs/data-science-machine-learning-and-ai-conferences-and-events-2018
 - ESANN
+- KBCOM workshop
+  - http://kbcom.org/
+- NIPS AKBC
+  - 2017: http://www.akbc.ws/2017/

@@ -18,3 +18,5 @@
   - http://kbcom.org/
 - NIPS AKBC
   - 2017: http://www.akbc.ws/2017/
+- DARPATech
+- GEOINT (by USGIF)
